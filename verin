@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Vérin hydraulique animé</title>
+
+<style>
+body {
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Animation de la tige */
+#tige {
+    animation: mouvement 3s ease-in-out infinite alternate;
+    transform-origin: left center;
+}
+
+@keyframes mouvement {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(120px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<svg width="600" height="200">
+
+    <!-- Corps du vérin -->
+    <rect x="100" y="80" width="300" height="40" rx="10" fill="#555"/>
+
+    <!-- Fond intérieur -->
+    <rect x="110" y="90" width="280" height="20" fill="#999"/>
+
+    <!-- Tige -->
+    <g id="tige">
+        <rect x="390" y="95" width="150" height="10" fill="#ccc"/>
+        <circle cx="540" cy="100" r="8" fill="#888"/>
+    </g>
+
+    <!-- Fixation arrière -->
+    <circle cx="100" cy="100" r="10" fill="#333"/>
+
+</svg>
+
+</body>
+</html>
+
